@@ -1,0 +1,671 @@
+{
+  "final_allocation": {
+    "Edge1": [
+      "EVENT_ORDERING"
+    ],
+    "Edge2": [],
+    "Core1": [
+      "RPC_HANDLER",
+      "COMMIT_COORD",
+      "DEADLOCK_DETECT",
+      "RECOVERY_ORCH",
+      "ANALYTICS"
+    ],
+    "Core2": [
+      "DSM_CACHE"
+    ],
+    "Cloud1": []
+  },
+  "history": [
+    {
+      "t": 0,
+      "traffic": 0.8,
+      "failed": null,
+      "total_tps": 233.21,
+      "node_tps": {
+        "Edge1": 20.19,
+        "Edge2": 0.0,
+        "Core1": 143.79,
+        "Core2": 25.58,
+        "Cloud1": 43.65
+      }
+    },
+    {
+      "t": 1,
+      "traffic": 0.9,
+      "failed": null,
+      "total_tps": 262.26,
+      "node_tps": {
+        "Edge1": 22.7,
+        "Edge2": 0.0,
+        "Core1": 161.7,
+        "Core2": 28.77,
+        "Cloud1": 49.09
+      }
+    },
+    {
+      "t": 2,
+      "traffic": 0.997,
+      "failed": null,
+      "total_tps": 290.73,
+      "node_tps": {
+        "Edge1": 25.17,
+        "Edge2": 0.0,
+        "Core1": 179.25,
+        "Core2": 31.89,
+        "Cloud1": 54.42
+      }
+    },
+    {
+      "t": 3,
+      "traffic": 1.091,
+      "failed": null,
+      "total_tps": 318.01,
+      "node_tps": {
+        "Edge1": 27.53,
+        "Edge2": 0.0,
+        "Core1": 196.08,
+        "Core2": 34.88,
+        "Cloud1": 59.53
+      }
+    },
+    {
+      "t": 4,
+      "traffic": 1.179,
+      "failed": null,
+      "total_tps": 343.58,
+      "node_tps": {
+        "Edge1": 29.74,
+        "Edge2": 0.0,
+        "Core1": 211.84,
+        "Core2": 37.69,
+        "Cloud1": 64.31
+      }
+    },
+    {
+      "t": 5,
+      "traffic": 1.259,
+      "failed": null,
+      "total_tps": 366.89,
+      "node_tps": {
+        "Edge1": 31.76,
+        "Edge2": 0.0,
+        "Core1": 226.21,
+        "Core2": 40.24,
+        "Cloud1": 68.67
+      }
+    },
+    {
+      "t": 6,
+      "traffic": 1.329,
+      "failed": "Cloud1",
+      "total_tps": 314.95,
+      "node_tps": {
+        "Edge1": 33.54,
+        "Edge2": 0.0,
+        "Core1": 238.9,
+        "Core2": 42.5,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 7,
+      "traffic": 1.389,
+      "failed": null,
+      "total_tps": 406.47,
+      "node_tps": {
+        "Edge1": 35.06,
+        "Edge2": 0.0,
+        "Core1": 327.0,
+        "Core2": 44.41,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 8,
+      "traffic": 1.437,
+      "failed": null,
+      "total_tps": 420.47,
+      "node_tps": {
+        "Edge1": 36.26,
+        "Edge2": 0.0,
+        "Core1": 338.26,
+        "Core2": 45.94,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 9,
+      "traffic": 1.472,
+      "failed": null,
+      "total_tps": 430.67,
+      "node_tps": {
+        "Edge1": 37.14,
+        "Edge2": 0.0,
+        "Core1": 346.47,
+        "Core2": 47.06,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 10,
+      "traffic": 1.493,
+      "failed": null,
+      "total_tps": 436.87,
+      "node_tps": {
+        "Edge1": 37.68,
+        "Edge2": 0.0,
+        "Core1": 351.46,
+        "Core2": 47.74,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 11,
+      "traffic": 1.5,
+      "failed": null,
+      "total_tps": 438.94,
+      "node_tps": {
+        "Edge1": 37.86,
+        "Edge2": 0.0,
+        "Core1": 353.12,
+        "Core2": 47.96,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 12,
+      "traffic": 1.493,
+      "failed": "Cloud1",
+      "total_tps": 436.83,
+      "node_tps": {
+        "Edge1": 37.67,
+        "Edge2": 0.0,
+        "Core1": 351.43,
+        "Core2": 47.73,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 13,
+      "traffic": 1.471,
+      "failed": null,
+      "total_tps": 430.6,
+      "node_tps": {
+        "Edge1": 37.14,
+        "Edge2": 0.0,
+        "Core1": 346.41,
+        "Core2": 47.05,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 14,
+      "traffic": 1.437,
+      "failed": null,
+      "total_tps": 420.36,
+      "node_tps": {
+        "Edge1": 36.25,
+        "Edge2": 0.0,
+        "Core1": 338.17,
+        "Core2": 45.93,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 15,
+      "traffic": 1.389,
+      "failed": null,
+      "total_tps": 406.33,
+      "node_tps": {
+        "Edge1": 35.04,
+        "Edge2": 0.0,
+        "Core1": 326.88,
+        "Core2": 44.4,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 16,
+      "traffic": 1.329,
+      "failed": null,
+      "total_tps": 388.78,
+      "node_tps": {
+        "Edge1": 33.53,
+        "Edge2": 0.0,
+        "Core1": 312.77,
+        "Core2": 42.48,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 17,
+      "traffic": 1.258,
+      "failed": null,
+      "total_tps": 368.09,
+      "node_tps": {
+        "Edge1": 31.75,
+        "Edge2": 0.0,
+        "Core1": 296.12,
+        "Core2": 40.22,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 18,
+      "traffic": 1.178,
+      "failed": null,
+      "total_tps": 344.67,
+      "node_tps": {
+        "Edge1": 29.73,
+        "Edge2": 0.0,
+        "Core1": 277.28,
+        "Core2": 37.66,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 19,
+      "traffic": 1.09,
+      "failed": null,
+      "total_tps": 318.99,
+      "node_tps": {
+        "Edge1": 27.51,
+        "Edge2": 0.0,
+        "Core1": 256.62,
+        "Core2": 34.86,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 20,
+      "traffic": 0.996,
+      "failed": "Edge2",
+      "total_tps": 291.58,
+      "node_tps": {
+        "Edge1": 25.15,
+        "Edge2": 0.0,
+        "Core1": 234.58,
+        "Core2": 31.86,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 21,
+      "traffic": 0.899,
+      "failed": null,
+      "total_tps": 263.01,
+      "node_tps": {
+        "Edge1": 22.68,
+        "Edge2": 0.0,
+        "Core1": 211.59,
+        "Core2": 28.74,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 22,
+      "traffic": 0.801,
+      "failed": null,
+      "total_tps": 234.36,
+      "node_tps": {
+        "Edge1": 20.21,
+        "Edge2": 0.0,
+        "Core1": 188.54,
+        "Core2": 25.61,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 23,
+      "traffic": 0.901,
+      "failed": null,
+      "total_tps": 263.52,
+      "node_tps": {
+        "Edge1": 22.73,
+        "Edge2": 0.0,
+        "Core1": 212.0,
+        "Core2": 28.79,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 24,
+      "traffic": 0.998,
+      "failed": null,
+      "total_tps": 292.08,
+      "node_tps": {
+        "Edge1": 25.19,
+        "Edge2": 0.0,
+        "Core1": 234.98,
+        "Core2": 31.92,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 25,
+      "traffic": 1.092,
+      "failed": null,
+      "total_tps": 319.46,
+      "node_tps": {
+        "Edge1": 27.55,
+        "Edge2": 0.0,
+        "Core1": 257.0,
+        "Core2": 34.91,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 26,
+      "traffic": 1.179,
+      "failed": null,
+      "total_tps": 345.1,
+      "node_tps": {
+        "Edge1": 29.76,
+        "Edge2": 0.0,
+        "Core1": 277.63,
+        "Core2": 37.71,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 27,
+      "traffic": 1.259,
+      "failed": null,
+      "total_tps": 368.48,
+      "node_tps": {
+        "Edge1": 31.78,
+        "Edge2": 0.0,
+        "Core1": 296.44,
+        "Core2": 40.26,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 28,
+      "traffic": 1.33,
+      "failed": null,
+      "total_tps": 389.12,
+      "node_tps": {
+        "Edge1": 33.56,
+        "Edge2": 0.0,
+        "Core1": 313.04,
+        "Core2": 42.52,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 29,
+      "traffic": 1.39,
+      "failed": null,
+      "total_tps": 406.61,
+      "node_tps": {
+        "Edge1": 35.07,
+        "Edge2": 0.0,
+        "Core1": 327.11,
+        "Core2": 44.43,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 30,
+      "traffic": 1.437,
+      "failed": null,
+      "total_tps": 420.57,
+      "node_tps": {
+        "Edge1": 36.27,
+        "Edge2": 0.0,
+        "Core1": 338.35,
+        "Core2": 45.96,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 31,
+      "traffic": 1.472,
+      "failed": null,
+      "total_tps": 430.74,
+      "node_tps": {
+        "Edge1": 37.15,
+        "Edge2": 0.0,
+        "Core1": 346.53,
+        "Core2": 47.07,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 32,
+      "traffic": 1.493,
+      "failed": "Edge2",
+      "total_tps": 436.91,
+      "node_tps": {
+        "Edge1": 37.68,
+        "Edge2": 0.0,
+        "Core1": 351.49,
+        "Core2": 47.74,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 33,
+      "traffic": 1.5,
+      "failed": null,
+      "total_tps": 438.94,
+      "node_tps": {
+        "Edge1": 37.86,
+        "Edge2": 0.0,
+        "Core1": 353.12,
+        "Core2": 47.96,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 34,
+      "traffic": 1.493,
+      "failed": null,
+      "total_tps": 436.8,
+      "node_tps": {
+        "Edge1": 37.67,
+        "Edge2": 0.0,
+        "Core1": 351.4,
+        "Core2": 47.73,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 35,
+      "traffic": 1.471,
+      "failed": null,
+      "total_tps": 430.53,
+      "node_tps": {
+        "Edge1": 37.13,
+        "Edge2": 0.0,
+        "Core1": 346.35,
+        "Core2": 47.04,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 36,
+      "traffic": 1.436,
+      "failed": null,
+      "total_tps": 420.25,
+      "node_tps": {
+        "Edge1": 36.24,
+        "Edge2": 0.0,
+        "Core1": 338.09,
+        "Core2": 45.92,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 37,
+      "traffic": 1.388,
+      "failed": null,
+      "total_tps": 406.19,
+      "node_tps": {
+        "Edge1": 35.03,
+        "Edge2": 0.0,
+        "Core1": 326.77,
+        "Core2": 44.38,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 38,
+      "traffic": 1.328,
+      "failed": null,
+      "total_tps": 388.61,
+      "node_tps": {
+        "Edge1": 33.52,
+        "Edge2": 0.0,
+        "Core1": 312.63,
+        "Core2": 42.46,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 39,
+      "traffic": 1.257,
+      "failed": null,
+      "total_tps": 367.89,
+      "node_tps": {
+        "Edge1": 31.73,
+        "Edge2": 0.0,
+        "Core1": 295.97,
+        "Core2": 40.2,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 40,
+      "traffic": 1.177,
+      "failed": null,
+      "total_tps": 344.45,
+      "node_tps": {
+        "Edge1": 29.71,
+        "Edge2": 0.0,
+        "Core1": 277.1,
+        "Core2": 37.64,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 41,
+      "traffic": 1.089,
+      "failed": null,
+      "total_tps": 318.75,
+      "node_tps": {
+        "Edge1": 27.49,
+        "Edge2": 0.0,
+        "Core1": 256.43,
+        "Core2": 34.83,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 42,
+      "traffic": 0.996,
+      "failed": null,
+      "total_tps": 291.34,
+      "node_tps": {
+        "Edge1": 25.13,
+        "Edge2": 0.0,
+        "Core1": 234.38,
+        "Core2": 31.83,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 43,
+      "traffic": 0.898,
+      "failed": null,
+      "total_tps": 262.75,
+      "node_tps": {
+        "Edge1": 22.66,
+        "Edge2": 0.0,
+        "Core1": 211.38,
+        "Core2": 28.71,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 44,
+      "traffic": 0.802,
+      "failed": null,
+      "total_tps": 234.62,
+      "node_tps": {
+        "Edge1": 20.23,
+        "Edge2": 0.0,
+        "Core1": 188.75,
+        "Core2": 25.64,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 45,
+      "traffic": 0.901,
+      "failed": null,
+      "total_tps": 263.78,
+      "node_tps": {
+        "Edge1": 22.75,
+        "Edge2": 0.0,
+        "Core1": 212.2,
+        "Core2": 28.82,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 46,
+      "traffic": 0.999,
+      "failed": null,
+      "total_tps": 292.33,
+      "node_tps": {
+        "Edge1": 25.21,
+        "Edge2": 0.0,
+        "Core1": 235.18,
+        "Core2": 31.94,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 47,
+      "traffic": 1.093,
+      "failed": null,
+      "total_tps": 319.7,
+      "node_tps": {
+        "Edge1": 27.57,
+        "Edge2": 0.0,
+        "Core1": 257.19,
+        "Core2": 34.93,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 48,
+      "traffic": 1.18,
+      "failed": null,
+      "total_tps": 345.32,
+      "node_tps": {
+        "Edge1": 29.78,
+        "Edge2": 0.0,
+        "Core1": 277.8,
+        "Core2": 37.73,
+        "Cloud1": 0.0
+      }
+    },
+    {
+      "t": 49,
+      "traffic": 1.26,
+      "failed": null,
+      "total_tps": 368.68,
+      "node_tps": {
+        "Edge1": 31.8,
+        "Edge2": 0.0,
+        "Core1": 296.6,
+        "Core2": 40.29,
+        "Cloud1": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "ranked": [
+    {
+      "node": "Cloud1",
+      "layer": "Cloud",
+      "score": 0.8489,
+      "latency_ms": 22,
+      "throughput_mbps": 1250,
+      "packet_loss_pct": 0.4,
+      "cpu_pct": 72,
+      "memory_gb": 16.0,
+      "tx_per_sec": 300,
+      "locks_pct": 15
+    },
+    {
+      "node": "Edge2",
+      "layer": "Edge",
+      "score": 0.4718,
+      "latency_ms": 15,
+      "throughput_mbps": 470,
+      "packet_loss_pct": 0.5,
+      "cpu_pct": 50,
+      "memory_gb": 4.5,
+      "tx_per_sec": 100,
+      "locks_pct": 8
+    },
+    {
+      "node": "Core1",
+      "layer": "Core",
+      "score": 0.2042,
+      "latency_ms": 8,
+      "throughput_mbps": 1000,
+      "packet_loss_pct": 0.1,
+      "cpu_pct": 65,
+      "memory_gb": 8.0,
+      "tx_per_sec": 250,
+      "locks_pct": 12
+    },
+    {
+      "node": "Core2",
+      "layer": "Core",
+      "score": 0.1905,
+      "latency_ms": 10,
+      "throughput_mbps": 950,
+      "packet_loss_pct": 0.2,
+      "cpu_pct": 58,
+      "memory_gb": 7.5,
+      "tx_per_sec": 230,
+      "locks_pct": 10
+    },
+    {
+      "node": "Edge1",
+      "layer": "Edge",
+      "score": 0.1393,
+      "latency_ms": 12,
+      "throughput_mbps": 500,
+      "packet_loss_pct": 0.2,
+      "cpu_pct": 45,
+      "memory_gb": 4.0,
+      "tx_per_sec": 120,
+      "locks_pct": 5
+    }
+  ]
+}

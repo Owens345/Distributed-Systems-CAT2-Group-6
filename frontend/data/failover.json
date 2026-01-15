@@ -1,0 +1,716 @@
+{
+  "replicas": {
+    "core_log": [
+      "Core2",
+      "Cloud1"
+    ],
+    "byz_guard": [
+      "Core1",
+      "Core2"
+    ],
+    "edge_cache": [
+      "Edge1",
+      "Edge2"
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": true,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 1,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": true,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 2,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": true,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 3,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": true,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 4,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": true,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 5,
+      "events": [
+        "FAIL:Core1"
+      ],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 6,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 7,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 8,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 9,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 10,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 11,
+      "events": [
+        "FAIL:Edge1"
+      ],
+      "alive": {
+        "Edge1": false,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 12,
+      "events": [
+        "RECOVER:Core2"
+      ],
+      "alive": {
+        "Edge1": false,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 13,
+      "events": [],
+      "alive": {
+        "Edge1": false,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 14,
+      "events": [],
+      "alive": {
+        "Edge1": false,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 15,
+      "events": [
+        "RECOVER:Edge1"
+      ],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 16,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 17,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 18,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 19,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 20,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 21,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 22,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 23,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": true,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": null
+    },
+    {
+      "t": 24,
+      "events": [
+        "FAIL:Edge2"
+      ],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": true,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": true,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 25,
+      "events": [
+        "FAIL:Core2"
+      ],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 26,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 27,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 28,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 29,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 30,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 31,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 32,
+      "events": [
+        "FAIL:Core2"
+      ],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 33,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 34,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 35,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 36,
+      "events": [
+        "FAIL:Core2"
+      ],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": true
+      },
+      "availability": {
+        "core_log": true,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 37,
+      "events": [
+        "FAIL:Cloud1"
+      ],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": false
+      },
+      "availability": {
+        "core_log": false,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 38,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": false
+      },
+      "availability": {
+        "core_log": false,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    },
+    {
+      "t": 39,
+      "events": [],
+      "alive": {
+        "Edge1": true,
+        "Edge2": false,
+        "Core1": false,
+        "Core2": false,
+        "Cloud1": false
+      },
+      "availability": {
+        "core_log": false,
+        "byz_guard": false,
+        "edge_cache": true
+      },
+      "action": "SHIFT_EDGE_TRAFFIC_TO_EDGE1"
+    }
+  ]
+}

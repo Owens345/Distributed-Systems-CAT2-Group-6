@@ -1,0 +1,70 @@
+{
+  "ranked": [
+    {
+      "node": "Cloud1",
+      "layer": "Cloud",
+      "base_latency_ms": 22,
+      "cond_fail_prob": 0.1975,
+      "e2e_latency_ms": 30.04,
+      "cpu_pct": 72,
+      "locks_pct": 15,
+      "packet_loss_pct": 0.4,
+      "tx_per_sec": 300
+    },
+    {
+      "node": "Edge2",
+      "layer": "Edge",
+      "base_latency_ms": 15,
+      "cond_fail_prob": 0.165,
+      "e2e_latency_ms": 19.64,
+      "cpu_pct": 50,
+      "locks_pct": 8,
+      "packet_loss_pct": 0.5,
+      "tx_per_sec": 100
+    },
+    {
+      "node": "Edge1",
+      "layer": "Edge",
+      "base_latency_ms": 12,
+      "cond_fail_prob": 0.1868,
+      "e2e_latency_ms": 16.09,
+      "cpu_pct": 45,
+      "locks_pct": 5,
+      "packet_loss_pct": 0.2,
+      "tx_per_sec": 120
+    },
+    {
+      "node": "Core2",
+      "layer": "Core",
+      "base_latency_ms": 10,
+      "cond_fail_prob": 0.2112,
+      "e2e_latency_ms": 13.85,
+      "cpu_pct": 58,
+      "locks_pct": 10,
+      "packet_loss_pct": 0.2,
+      "tx_per_sec": 230
+    },
+    {
+      "node": "Core1",
+      "layer": "Core",
+      "base_latency_ms": 8,
+      "cond_fail_prob": 0.1116,
+      "e2e_latency_ms": 9.63,
+      "cpu_pct": 65,
+      "locks_pct": 12,
+      "packet_loss_pct": 0.1,
+      "tx_per_sec": 250
+    }
+  ],
+  "highest": {
+    "node": "Cloud1",
+    "layer": "Cloud",
+    "base_latency_ms": 22,
+    "cond_fail_prob": 0.1975,
+    "e2e_latency_ms": 30.04,
+    "cpu_pct": 72,
+    "locks_pct": 15,
+    "packet_loss_pct": 0.4,
+    "tx_per_sec": 300
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "ranked": [
+    {
+      "node": "Cloud1",
+      "layer": "Cloud",
+      "score": 0.72,
+      "locks_pct": 15,
+      "cpu_pct": 72,
+      "tx_per_sec": 300
+    },
+    {
+      "node": "Core1",
+      "layer": "Core",
+      "score": 0.6112,
+      "locks_pct": 12,
+      "cpu_pct": 65,
+      "tx_per_sec": 250
+    },
+    {
+      "node": "Core2",
+      "layer": "Core",
+      "score": 0.4739,
+      "locks_pct": 10,
+      "cpu_pct": 58,
+      "tx_per_sec": 230
+    },
+    {
+      "node": "Edge2",
+      "layer": "Edge",
+      "score": 0.4591,
+      "locks_pct": 8,
+      "cpu_pct": 50,
+      "tx_per_sec": 100
+    },
+    {
+      "node": "Edge1",
+      "layer": "Edge",
+      "score": 0.258,
+      "locks_pct": 5,
+      "cpu_pct": 45,
+      "tx_per_sec": 120
+    }
+  ],
+  "top_nodes": [
+    {
+      "node": "Cloud1",
+      "layer": "Cloud",
+      "score": 0.72,
+      "locks_pct": 15,
+      "cpu_pct": 72,
+      "tx_per_sec": 300
+    },
+    {
+      "node": "Core1",
+      "layer": "Core",
+      "score": 0.6112,
+      "locks_pct": 12,
+      "cpu_pct": 65,
+      "tx_per_sec": 250
+    },
+    {
+      "node": "Core2",
+      "layer": "Core",
+      "score": 0.4739,
+      "locks_pct": 10,
+      "cpu_pct": 58,
+      "tx_per_sec": 230
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "points": [
+    {
+      "replication_factor": 1,
+      "batch_size": 1,
+      "pbft_mode": false,
+      "throughput": 1000.0,
+      "latency": 13.4
+    },
+    {
+      "replication_factor": 1,
+      "batch_size": 1,
+      "pbft_mode": true,
+      "throughput": 880.0,
+      "latency": 15.81
+    },
+    {
+      "replication_factor": 1,
+      "batch_size": 2,
+      "pbft_mode": false,
+      "throughput": 1150.0,
+      "latency": 13.0
+    },
+    {
+      "replication_factor": 1,
+      "batch_size": 2,
+      "pbft_mode": true,
+      "throughput": 1012.0,
+      "latency": 15.34
+    },
+    {
+      "replication_factor": 1,
+      "batch_size": 4,
+      "pbft_mode": false,
+      "throughput": 1300.0,
+      "latency": 12.6
+    },
+    {
+      "replication_factor": 1,
+      "batch_size": 4,
+      "pbft_mode": true,
+      "throughput": 1144.0,
+      "latency": 14.86
+    },
+    {
+      "replication_factor": 1,
+      "batch_size": 8,
+      "pbft_mode": false,
+      "throughput": 1450.0,
+      "latency": 12.19
+    },
+    {
+      "replication_factor": 1,
+      "batch_size": 8,
+      "pbft_mode": true,
+      "throughput": 1276.0,
+      "latency": 14.39
+    },
+    {
+      "replication_factor": 1,
+      "batch_size": 16,
+      "pbft_mode": false,
+      "throughput": 1600.0,
+      "latency": 11.79
+    },
+    {
+      "replication_factor": 1,
+      "batch_size": 16,
+      "pbft_mode": true,
+      "throughput": 1408.0,
+      "latency": 13.91
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 1,
+      "pbft_mode": false,
+      "throughput": 930.0,
+      "latency": 14.74
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 1,
+      "pbft_mode": true,
+      "throughput": 818.4,
+      "latency": 17.15
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 2,
+      "pbft_mode": false,
+      "throughput": 1069.5,
+      "latency": 14.3
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 2,
+      "pbft_mode": true,
+      "throughput": 941.16,
+      "latency": 16.64
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 4,
+      "pbft_mode": false,
+      "throughput": 1209.0,
+      "latency": 13.86
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 4,
+      "pbft_mode": true,
+      "throughput": 1063.92,
+      "latency": 16.12
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 8,
+      "pbft_mode": false,
+      "throughput": 1348.5,
+      "latency": 13.41
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 8,
+      "pbft_mode": true,
+      "throughput": 1186.68,
+      "latency": 15.61
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 16,
+      "pbft_mode": false,
+      "throughput": 1488.0,
+      "latency": 12.97
+    },
+    {
+      "replication_factor": 2,
+      "batch_size": 16,
+      "pbft_mode": true,
+      "throughput": 1309.44,
+      "latency": 15.09
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 1,
+      "pbft_mode": false,
+      "throughput": 860.0,
+      "latency": 16.08
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 1,
+      "pbft_mode": true,
+      "throughput": 756.8,
+      "latency": 18.49
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 2,
+      "pbft_mode": false,
+      "throughput": 989.0,
+      "latency": 15.6
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 2,
+      "pbft_mode": true,
+      "throughput": 870.32,
+      "latency": 17.94
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 4,
+      "pbft_mode": false,
+      "throughput": 1118.0,
+      "latency": 15.12
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 4,
+      "pbft_mode": true,
+      "throughput": 983.84,
+      "latency": 17.38
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 8,
+      "pbft_mode": false,
+      "throughput": 1247.0,
+      "latency": 14.63
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 8,
+      "pbft_mode": true,
+      "throughput": 1097.36,
+      "latency": 16.83
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 16,
+      "pbft_mode": false,
+      "throughput": 1376.0,
+      "latency": 14.15
+    },
+    {
+      "replication_factor": 3,
+      "batch_size": 16,
+      "pbft_mode": true,
+      "throughput": 1210.88,
+      "latency": 16.27
+    }
+  ],
+  "pareto_front": [
+    {
+      "replication_factor": 1,
+      "batch_size": 16,
+      "pbft_mode": false,
+      "throughput": 1600.0,
+      "latency": 11.79
+    }
+  ],
+  "recommended": {
+    "replication_factor": 1,
+    "batch_size": 16,
+    "pbft_mode": false,
+    "throughput": 1600.0,
+    "latency": 11.79
+  }
+}

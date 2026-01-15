@@ -1,0 +1,58 @@
+{
+  "ranked": [
+    {
+      "node": "Core1",
+      "layer": "Core",
+      "failure_type": "Byzantine",
+      "risk": 0.8602,
+      "cpu_pct": 65,
+      "locks_pct": 12,
+      "tx_per_sec": 250
+    },
+    {
+      "node": "Core2",
+      "layer": "Core",
+      "failure_type": "Crash",
+      "risk": 0.7588,
+      "cpu_pct": 58,
+      "locks_pct": 10,
+      "tx_per_sec": 230
+    },
+    {
+      "node": "Cloud1",
+      "layer": "Cloud",
+      "failure_type": "Omission",
+      "risk": 0.6935,
+      "cpu_pct": 72,
+      "locks_pct": 15,
+      "tx_per_sec": 300
+    },
+    {
+      "node": "Edge1",
+      "layer": "Edge",
+      "failure_type": "Crash",
+      "risk": 0.5887,
+      "cpu_pct": 45,
+      "locks_pct": 5,
+      "tx_per_sec": 120
+    },
+    {
+      "node": "Edge2",
+      "layer": "Edge",
+      "failure_type": "Omission",
+      "risk": 0.5512,
+      "cpu_pct": 50,
+      "locks_pct": 8,
+      "tx_per_sec": 100
+    }
+  ],
+  "highest_risk": {
+    "node": "Core1",
+    "layer": "Core",
+    "failure_type": "Byzantine",
+    "risk": 0.8602,
+    "cpu_pct": 65,
+    "locks_pct": 12,
+    "tx_per_sec": 250
+  }
+}
