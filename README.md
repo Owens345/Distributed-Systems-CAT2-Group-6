@@ -1,9 +1,7 @@
-JKUAT ICS 2403 CAT 2 . Full Code Bundle + Simple Frontend
-=========================================================
+Group6 CAT 2
+============
 
-This project is a runnable reference implementation that maps directly to the CAT 2 tasks (a–t).
-
-What you get
+Contents
 ------------
 1) Java simulation (Maven) modeling nodes, services/events, async message passing, failures, RPC, transaction commits, recovery, and deadlock detection.
 2) Python simulations for dynamic process allocation/load balancing, failure injection, redundancy/failover, Pareto trade-off analysis, bottleneck ranking, risk scoring, and throughput improvement estimation.
@@ -58,13 +56,3 @@ Mapping to CAT tasks
 (r) docs/access_control_replication.md (state mgmt + correctness notes)
 (s) docs/integration.md (carrier-grade integrated view)
 (t) docs/tradeoffs.md (multi-dimensional critique)
-
-Notes
------
-- This is a “teaching-grade” implementation: it is runnable, testable, and readable.
-- Where the CAT asks for “formal proofs”, the docs include proof sketches and clear bounds,
-  and the simulation code provides validation hooks.
-
-Source
-------
-Dataset and task statement copied from the provided CAT PDF.
